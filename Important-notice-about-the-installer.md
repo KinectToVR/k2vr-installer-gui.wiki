@@ -60,4 +60,4 @@ We are sorry for the inconvenience this issue caused. I thought I tested this th
 I did not consider that someone would choose a folder that already contains other data as the install location.
 As already mentioned above, please always keep backups of your data. This installer [isn't the first one](https://bugs.mojang.com/browse/MCL-14107) with that problem and definitely won't be the last. I wouldn't be surprised if one of the programs you have installed on your PC right now suffers from the same problem.
 
-If you have any more questions, are unsure or scared, don't hesitate to contact me [on Discord](https://discord.gg/YBQCRDG) or by commenting on this issue.
+If you have any more questions, are unsure or scared, don't hesitate to contact me [on Discord](https://discord.gg/YBQCRDG)
