@@ -38,11 +38,12 @@ The short version:
  - **Do not try to uninstall KinectToVR from Add/Remove Programs.**
  - **Do not re-run the same installer you downloaded from our Discord server.**
 
-If you want to uninstall KinectToVR and your installation is affected, the safest way to do so is to install a new version on top of it.
+If you want to uninstall KinectToVR and your installation is affected, the safest way to do so is to install a [new version](https://cdn.discordapp.com/attachments/728629170950766702/780403645400350750/k2ex-installer-9b65c0a.exe) on top of it.
 **Important:** [If it asks you if you want to permanently delete the old installation directory, click **No**!](https://i.imgur.com/16ZKXLF.png)
+
 **Even more important:** BACKUP YOUR DATA (that is also general advice)
 
-**IF YOU ARE UNSURE:** Please don't hesitate to contact me [on Discord](https://discord.gg/YBQCRDG)
+**IF YOU ARE UNSURE:** Please don't hesitate to contact us [on Discord](https://discord.gg/YBQCRDG)
 
 # Too late, my data is gone. What now?
 All you can do now is restore from a backup or use data recovery software to restore your files.
@@ -55,9 +56,9 @@ No, but we can help walk you through file recovery.
 # What are we doing to prevent this?
 We will DM every user who we know the installer link was sent to. We will also make an announcement. Future versions of the installer will not allow you to install KinectToVR into a folder that is not designated for it.
 
-# Further information
-We are sorry for the inconvenience this issue caused. I thought I tested this thoroughly enough, but apparently I didn't. In the future, I will test everything that deletes data even more thoroughly.
+# Developer's Note:
+I am sorry for the inconvenience this issue caused. I thought I tested this thoroughly enough, but apparently I didn't. In the future, I will test everything that deletes data even more thoroughly.
 I did not consider that someone would choose a folder that already contains other data as the install location.
 As already mentioned above, please always keep backups of your data. This installer [isn't the first one](https://bugs.mojang.com/browse/MCL-14107) with that problem and definitely won't be the last. I wouldn't be surprised if one of the programs you have installed on your PC right now suffers from the same problem.
 
-If you have any more questions, are unsure or scared, don't hesitate to contact me [on Discord](https://discord.gg/YBQCRDG)
+If you have any more questions, are unsure or scared, don't hesitate to contact us [on Discord](https://discord.gg/YBQCRDG) or by commenting on this issue.
