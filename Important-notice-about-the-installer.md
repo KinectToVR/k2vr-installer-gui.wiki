@@ -4,6 +4,8 @@
 **Most likely not.**
 This bug only affects installs that meet **all** the following criteria:
 - Installed KinectToVR **before November 23rd 2020**. If you installed after this date, We already fixed the bug and you are **not** affected.
+ - Versions **2.0** and **2.0.2** are affected
+ - as of November 23rd we are distributing **2.0.3 which fixes the bug**
 - Installed using k2vr-installer-gui (Also seen as K2EX Installer)
   - If the installer looked like [this](https://i.imgur.com/2W03mOi.png), **you are not affected**
   - k2vr-installer-gui was only officially distributed on our Discord server, if you downloaded the installer from https://k2vr.tech you are **not** affected
