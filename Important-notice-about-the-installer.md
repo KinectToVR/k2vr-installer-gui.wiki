@@ -1,5 +1,7 @@
 ## We have discovered a bug that could lead to data loss in beta versions of K2EX Installer (k2vr-installer-gui)
 
+# If you installed 0.8.0 you are not affected
+
 ## Am I affected by this?
 **Most likely not.**
 This bug only affects installs that meet **all** the following criteria:
